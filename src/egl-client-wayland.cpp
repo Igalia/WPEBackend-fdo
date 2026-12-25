@@ -41,7 +41,7 @@ BackendWayland::~BackendWayland() = default;
 
 EGLNativeDisplayType BackendWayland::nativeDisplay() const
 {
-    return m_base.display();
+    return EGLNativeDisplayType(m_base.display());
 }
 
 uint32_t BackendWayland::platform() const
